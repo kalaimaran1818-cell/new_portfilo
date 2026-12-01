@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account Form</title>
+</head>
+<body>
+
+<form>
+
+    <label>Account Type *</label>
+    <input type="radio" name="account" value="personal" checked>
+    Personal Account
+
+    <input type="radio" name="account" value="business">
+    Business Account
+
+    <br><br>
+
+    <label>First Name *</label>
+    <input type="text" name="firstname" required>
+
+    <br><br>
+
+    <label>Last Name *</label>
+    <input type="text" name="lastname" required>
+
+    <br><br>
+
+    <label>Country/Region *</label>
+    <select name="country">
+        <option>India</option>
+        <option>United States</option>
+        <option>United Kingdom</option>
+    </select>
+
+    <br><br>
+
+    <label>Street Address *</label>
+    <input type="text" name="address" required>
+
+    <br><br>
+
+    <label>Street Address 2</label>
+    <input type="text" name="address2">
+
+    <br><br>
+
+    <label>City *</label>
+    <input type="text" name="city" required>
+
+    <br><br>
+
+    <label>State/Province *</label>
+    <select name="state">
+        <option>Select State or Province</option>
+        <option>Tamil Nadu</option>
+        <option>Kerala</option>
+        <option>Karnataka</option>
+        <option>Andhra Pradesh</option>
+    </select>
+
+    <br><br>
+
+    <label>ZIP/Postal Code *</label>
+    <input type="text" name="zipcode" required>
+
+    <br><br>
+
+    <label>Phone Number *</label>
+    <input type="tel" name="phone" required>
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
